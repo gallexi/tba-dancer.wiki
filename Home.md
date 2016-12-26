@@ -21,3 +21,7 @@ and now my database is a bit messed up =[
 I've learned that the issue with my database being a bit messed up is that my browser was holding a cookie which kept me logged in, but in the meantime I deleted the database and recreated it so my app had no idea *who* the person was who was supposedly logged in. That's neat.
 
 Current problems: I'm very confused with git and how some things seem to come along with branching and checkouts but the db doesn't seem to be included with that. I looked briefly for my .gitignore to see if the db is in that, but I couldn't find it and I moved on quickly. Definitely too tired to continue coding; I'll follow up with this in the morning.
+
+Todo tomorrow: 
+-Seed with some comps
+-Write indexing of seeks in comps page
