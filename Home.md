@@ -1,1 +1,3 @@
 Welcome to the tba-dancer wiki!
+
+I'm going to be running this wiki as a blog to document my work on this super experimental app. I'm using this winter break to set out to build an app that I believe will both be useful and teach me a lot about Rails development. Starting out, I realize that most of what I'll be implementing involves techniques and technologies that I've never worked with before. This blog will be my documentation of that!
