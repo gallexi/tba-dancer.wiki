@@ -1,0 +1,1 @@
+Today I'll be following this tutorial: https://devcenter.heroku.com/articles/getting-started-with-rails5#database
